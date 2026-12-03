@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { BriefcaseBusiness, FileCheck, Globe, Landmark, UserRoundPlus } from 'lucide-react';
 import { PrimaryButton } from '../common/Buttons';
 import SectionHeader from '../common/SectionHeader';
+import { CALENDLY_URL } from '../../constants/siteLinks';
 
 const investorRouteCards = [
   { title: 'NRIs', text: 'Invest directly from the country where you live.', icon: Globe },
@@ -306,7 +307,7 @@ export default function HowItWorksJourney() {
           Minimum US $10,000, top-up from US $1,000. Partial / Full withdrawal anytime.
         </p>
         <div className="journey-sequence mt-8 text-center xl:mt-10" style={{ '--journey-delay': '2860ms' }}>
-          <PrimaryButton size="steps" href="https://paasa.com/install-app?utm_source=BrainTreeCapital&utm_medium=Distribution&utm_campaign=referral-by-braintree-capital&utm_content=BRAINWM&utm_term=braintreecapital" target='blank'>Open account</PrimaryButton>
+          <PrimaryButton size="steps" href={CALENDLY_URL} target="_blank" rel="noopener noreferrer">Book a call</PrimaryButton>
         </div>
       </div>
     </section>

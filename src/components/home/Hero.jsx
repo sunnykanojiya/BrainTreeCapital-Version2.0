@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import GlobeHero from '../globe/GlobeHero';
-import { PrimaryButton, SecondaryButton } from '../common/Buttons';
-import { APP_INSTALL_URL, CALENDLY_URL } from '../../constants/siteLinks';
+import { PrimaryButton } from '../common/Buttons';
+import { CALENDLY_URL } from '../../constants/siteLinks';
 import useInView from '../../hooks/useInView';
 
 function HeroPhrases() {
@@ -40,22 +40,13 @@ export default function Hero() {
               <div className="mt-2 flex w-full max-w-[320px] flex-col items-center gap-3 md:max-w-none md:flex-row md:gap-4 xl:mt-8">
                 <PrimaryButton
                   size="hero"
-                  href={APP_INSTALL_URL}
+                  href={CALENDLY_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full md:w-auto"
                 >
-                  Start investing
+                  Schedule a call
                 </PrimaryButton>
-                <SecondaryButton
-                  size="hero"
-                  href={CALENDLY_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full border-[#dce5f1] bg-white md:w-auto"
-                >
-                  Speak with us
-                </SecondaryButton>
               </div>
 
               <div className="mt-5 flex flex-wrap items-center gap-2 xl:flex-nowrap">

@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import BrandLogo from '../common/BrandLogo';
-import { CONTACT_PAGE_URL } from '../../constants/siteLinks';
 
 export default function SiteFooter() {
   return (
@@ -16,7 +15,7 @@ export default function SiteFooter() {
               <h3 className="text-[14px] font-semibold leading-5 text-[#F7CD62]">Explore</h3>
               <ul className="mt-[14px] space-y-[10px] text-[15px] leading-5 text-[#C5D0E8]">
                 <li><Link to="/#portfolios" className="hover:text-white">Portfolios</Link></li>
-                <li><Link to="/#why-us" className="hover:text-white">Why Uss</Link></li>
+                <li><Link to="/#why-us" className="hover:text-white">Why Us</Link></li>
                 <li><Link to="/#how-it-works" className="hover:text-white">How it works</Link></li>
               </ul>
             </div>
@@ -24,7 +23,7 @@ export default function SiteFooter() {
               <h3 className="text-[14px] font-semibold leading-5 text-[#F7CD62]">Company</h3>
               <ul className="mt-[14px] space-y-[10px] text-[15px] leading-5 text-[#C5D0E8]">
                 <li><Link to="/#about" className="hover:text-white">About and team</Link></li>
-                <li><a href={CONTACT_PAGE_URL} target="_blank" rel="noopener noreferrer" className="hover:text-white">Contact Us →</a></li>
+                <li><Link to="/contact" className="hover:text-white">Contact Us →</Link></li>
               </ul>
             </div>
             <div>

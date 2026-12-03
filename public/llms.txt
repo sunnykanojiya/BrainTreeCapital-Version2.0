@@ -1,0 +1,272 @@
+# BrainTree Capital
+
+## Company Overview
+
+BrainTree Capital provides professionally managed global investment portfolios for Indian residents, Non-Resident Indians (NRIs), GCC residents, and other eligible foreign investors. Its website presents a globally diversified, ETF-based approach designed to give investors exposure beyond Indian markets through a single managed portfolio rather than an accumulation of individual stock picks.
+
+The company's stated goal is to help investors build dollar-denominated assets for global life goals, diversify risk beyond India and a single company or country, and access ideas and sectors associated with technologies and global businesses. The BrainTree Capital approach is methodical and rules-based: it focuses on a diversified portfolio, portfolio construction across multiple investment layers, and periodic rebalancing rather than individual recommendations or tips.
+
+The company's team combines experience in banking, asset management, quantitative risk management, trading, and client relationships. Everyone on the team is described as personally invested in the same strategies managed for clients.
+
+BrainTree Capital's website describes all investments as involving risk and states that returns fluctuate. It also states that past performance does not guarantee future results and that tax treatment depends on residency and individual circumstances.
+
+## Investment Offerings
+
+### BrainTree Wealth Builder
+
+BrainTree Wealth Builder is a global UCITS portfolio built on the Layered Pyramid approach to portfolio management.
+
+The portfolio is intended to provide a diversified, professionally managed global investment option through ETFs. It uses four investment layers that range from defensive and income assets at the base to higher-growth themes at the top. The approach is designed to combine capital preservation with exposure to broad global markets, systematic factors, and selected conviction themes.
+
+The website lists the following minimum investment amounts:
+
+- BrainTree Wealth Builder: US $10,000.
+- Additional investment (top-up): US $1,000.
+
+The "All Weather Portfolio" subpage describes a global ETF portfolio built on the Layered Pyramid, rebalanced quarterly, with a starting amount of US $10,000. It is presented for investors seeking less guesswork, families planning for goals such as education abroad, RSU holders, and business owners seeking diversification beyond one company or one country.
+
+The two-portfolio names on the site should not be merged as if they were identical. The All Weather Portfolio subpage is the website's detailed "All Weather" presentation and should be linked specifically for that portfolio description.
+
+### BrainTree Income Builder
+
+BrainTree Income Builder is described by the website as a portfolio with a Systematic Withdrawal Plan.
+
+This strategy is presented as an income-oriented global investment option. The website's approved FAQ lists the minimum investment size for BrainTree Income Builder as US $300,000.
+
+The website does not provide additional assumptions about payout amount, payout frequency, expected income, or investment guarantees for this strategy. It also does not provide a detailed strategy description beyond its association with a Systematic Withdrawal Plan.
+
+## Investment Approach
+
+### The Layered Pyramid
+
+BrainTree Capital presents a four-layer ETF pyramid:
+
+- **Defensive and Income:** The base layer preserves capital and generates steady returns.
+- **Core Equity:** The middle broad-market layer owns the global market through index ETFs.
+- **Smart Beta:** This layer uses momentum-based ETFs and stocks.
+- **Conviction:** The top layer focuses on high-growth themes, future technologies, innovation, and potential multibagger opportunities.
+
+The portfolio layers are described as being created mathematically with low correlation. The investment committee sets layer sizes, and the portfolio is presented as rebalanced approximately once a quarter. Rebalancing is generally carried out every quarter, with an email notification to review and approve proposed changes.
+
+The website describes the overall approach as a barbell:
+
+- A preservation core representing approximately 70% to 80% of the portfolio.
+- A growth sleeve representing approximately 20% to 30% of the portfolio.
+
+The stated purpose of this structure is to combine capital-preservation assets with a bounded high-conviction growth sleeve. The website does not present these percentages as guaranteed allocations or expected returns.
+
+### UCITS and Diversification
+
+The portfolio section describes BrainTree Capital's strategies as multi-asset, multi-geographic, multi-industry, and multi-currency portfolios. The All Weather portfolio section states that the portfolios largely hold UCITS. The website explains that UCITS are used to provide eligible high-net-worth clients with potential estate-tax and tax-efficiency benefits, including lower withholding tax on dividends and the accumulation feature associated with UCITS portfolios.
+
+The UCITS, estate-tax, and withholding-tax descriptions are stated in general terms on the website and are not presented as personal tax advice.
+
+## Who BrainTree Capital Serves
+
+### Investors in India
+
+The website serves Indian residents interested in global investment opportunities, including individuals who want a managed global portfolio instead of selecting individual stocks. It describes the offering for "AIF/PMS seeking global returns," and resident Indian investors can invest through the RBI's Liberalised Remittance Scheme (LRS), subject to applicable rules and eligibility.
+
+The current LRS information on the website states an annual remittance limit of up to US $250,000 per resident Indian individual, subject to applicable RBI rules. Resident investors can open an account digitally and complete KYC.
+
+### Non-Resident Indians (NRIs)
+
+NRIs can invest directly from the country where they live. The website presents this route as a way to keep wealth working in global markets while an investor lives outside India.
+
+### CXOs Holding RSUs
+
+BrainTree Capital's audience section explains that executives in Indian technology companies who hold RSUs may use a diversified global portfolio to spread risk beyond one company's shares. The website describes selling RSUs in a planned manner and investing directly, and asks these investors to diversify wealth beyond a single company or country.
+
+The website does not make unsupported tax claims or promise any result from selling or diversifying RSUs.
+
+### Business Owners
+
+The website is relevant to business owners who want to put surplus capital to work outside India and spread risk beyond their operating business and country. It states that these investments should be considered under the RBI's applicable rules and the investor's own circumstances.
+
+## Relevant Investment Topics
+
+### Global Investing from India
+
+BrainTree Capital provides an entry point for Indian residents seeking exposure to global markets and US-listed securities through managed portfolios. The website frames global investing as a way to build a dollar corpus for goals such as education, travel, settling abroad, or medical treatment, and to diversify beyond India.
+
+### US Stocks and Global Markets
+
+The website says that portfolio holdings are listed on the New York Stock Exchange or recognised exchanges. The broker and custodian described by the site is Interactive Brokers (IBKR), registered with the Securities and Exchange Commission (SEC) and subject to applicable FINRA regulations. Securities are held in the investor's name.
+
+### Global ETF and UCITS Portfolios
+
+Both the Wealth Builder and All Weather pages describe global ETF or UCITS portfolio structures. The content emphasizes diversification across assets, geography, currency, and industry.
+
+### Global Wealth Building and Diversification
+
+The portfolio approach seeks to create a diversified global portfolio rather than selecting individual stocks based on tips. It is also presented as a way to expose an investor to future technologies and ideas developed across global markets.
+
+### Currency Considerations
+
+The website identifies multi-currency diversification as part of its portfolio presentation and describes US-dollar assets as a potential structural hedge. It does not provide an individualized currency recommendation or guaranteed currency outcome.
+
+### Income-Oriented Global Investing
+
+BrainTree Income Builder is the site's income-oriented offering and is described in connection with a Systematic Withdrawal Plan. Additional payout or income details are not stated on the current approved website.
+
+### Investment Process and Account Opening
+
+The website describes a four-part starting journey:
+
+1. Open an account online.
+2. Complete digital KYC, described as taking approximately one day and requiring no branch visit or physical paperwork.
+3. Choose the relevant investor route.
+4. Resident Indians invest through RBI LRS; NRIs and RSU holders can invest through their respective direct routes.
+
+The online account and platform route is hosted on Paasa.
+
+### Funding and Withdrawals
+
+For resident Indians, the website identifies funding abroad through the RBI LRS framework. Its FAQ states that investors can invest and withdraw with a single click through the Paasa dashboard. The process copy also states that partial or full withdrawals are available anytime.
+
+The current website does not give a step-by-step funding instruction, transfer timetable, or bank-transfer procedure beyond the LRS and Paasa references.
+
+### Fees and Portfolio Management
+
+The total annual fee is 2% of Assets Under Management (AUM). The website states that this 2% fee includes both portfolio management fees and platform fees.
+
+The FAQ does not itemize custody, exchange, brokerage, transaction, tax, or other third-party charges. It should not be inferred that no additional costs apply; only the stated 2% total annual fee is confirmed.
+
+### Regulatory Compliance and Investor Protection
+
+The website states that its investment process follows applicable regulations in India and the USA, including RBI LRS for eligible resident Indian remittances and SEC/FINRA requirements for the US broker and custodian. It describes:
+
+- Listed portfolio securities held in the investor's name.
+- Interactive Brokers as the described broker and custodian.
+- Citi Bank as the money account or wallet provider.
+- Separation of client funds from the platform's operational funds.
+- Withdrawals only to a bank account held in the client's own name.
+- Eligible money and securities protected under SIPC coverage, subject to SIPC terms and conditions, up to US $500,000.
+
+SIPC coverage is subject to applicable conditions and should not be interpreted as protection against ordinary investment losses.
+
+### Security
+
+The FAQ states that Paasa uses 256-bit encryption to protect client data and conducts regular Vulnerability Assessment and Penetration Testing (VAPT). It also states that Paasa has completed required checks for ISO 27001 certification and separates client funds from operational funds. The FAQ clarifies that these measures reduce security and fraud risks but do not guarantee protection against every security threat.
+
+### Taxes and Reporting
+
+The website states that tax treatment depends on residency and individual circumstances. It also states that UCITS are used by eligible high-net-worth investors for a potentially more tax-efficient structure and lower withholding tax on dividends. The current website does not publish an investor tax guide, a tax filing checklist, or specific tax-reporting forms for each residency.
+
+## Frequently Asked Questions
+
+### What is BrainTree Capital?
+
+BrainTree Capital is a provider of professionally managed global investment portfolios for Indian residents, NRIs, GCC residents, and other eligible foreign investors. It offers portfolio approaches for global wealth building and income planning.
+
+### What portfolios does BrainTree Capital offer?
+
+The website names BrainTree Wealth Builder and BrainTree Income Builder. Wealth Builder is described as a global UCITS portfolio using the Layered Pyramid approach. Income Builder is described as a portfolio with a Systematic Withdrawal Plan. The All Weather Portfolio subpage provides a detailed presentation of a global ETF portfolio built on the Layered Pyramid.
+
+### What is the difference between Wealth Builder and Income Builder?
+
+BrainTree Wealth Builder is described as a diversified global UCITS portfolio built on the Layered Pyramid approach. BrainTree Income Builder is described as a strategy with a Systematic Withdrawal Plan. The current website does not provide additional approved assumptions or payout parameters for Income Builder.
+
+### Who can invest through BrainTree Capital?
+
+The website identifies Indian residents, NRIs, CXOs holding RSUs, business owners, and foreign investors, subject to applicable eligibility and regulations. Resident Indian investors must also use permitted remittance routes such as RBI LRS.
+
+### What is the minimum investment size?
+
+- BrainTree Wealth Builder: US $10,000.
+- Additional top-up: US $1,000.
+- BrainTree Income Builder: US $300,000.
+
+Partial or full withdrawals are described as available anytime.
+
+### What are the fees?
+
+The total annual fee is 2% of Assets Under Management. The website states that this includes portfolio management and platform fees.
+
+### How does the investment process work?
+
+An investor opens an account online, completes digital KYC, selects an investor route, and invests through the applicable process. Resident Indians invest through RBI LRS. NRIs invest directly from the country where they live. RSU holders can sell RSUs in a planned manner and invest directly. The process is designed to avoid branch visits and physical paperwork.
+
+### How can investors transfer money?
+
+Resident Indian investors fund investments through the RBI LRS framework for permitted foreign investment, subject to the applicable annual limits and rules. The website does not provide more detailed transfer instructions on the current public pages.
+
+### How can investors withdraw funds?
+
+The FAQ states that investors can withdraw through the Paasa dashboard with a single click. The process section describes partial or full withdrawal anytime. Withdrawals can only be made to a bank account held in the investor's own name.
+
+### What regulatory and compliance information is provided?
+
+The website states compliance with applicable Indian and US requirements, including RBI LRS for resident Indian remittances and SEC/FINRA requirements for the described US broker and custodian. Interactive Brokers is identified as the broker and custodian.
+
+### What security and investor protections are described?
+
+The website identifies separate custody of client funds and securities, 256-bit data encryption, VAPT security testing, ISO 27001 certification work, withdrawal controls, and SIPC coverage subject to terms and conditions. Investment value can still fluctuate, and no platform can eliminate all security or investment risk.
+
+### What tax and reporting information is available?
+
+The website states that tax treatment depends on residency and individual circumstances and explains the intended UCITS tax-efficiency context. It does not provide specific tax forms or personalized reporting guidance.
+
+## Website Pages
+
+### Company Overview
+
+- [BrainTree Capital Home](https://www.braintreecap.com/): Main overview of BrainTree Capital, global investing, curated portfolios, the four-layer approach, target audiences, account setup, team, safety, and FAQs.
+- [About BrainTree Capital and the Team](https://www.braintreecap.com/#about): Information about the company's leadership, experience, portfolio management team, and advisor.
+
+### Investment Portfolios
+
+- [Global Investment Portfolios](https://www.braintreecap.com/#global-portfolios): Overview of BrainTree Wealth Builder and BrainTree Income Builder, including the stated UCITS and Systematic Withdrawal Plan descriptions.
+- [All Weather Portfolio](https://www.braintreecap.com/portfolios/all-weather): Detailed page for the All Weather global ETF portfolio, the Layered Pyramid, portfolio construction, intended audiences, and UCITS considerations.
+
+### Investment Approach
+
+- [The Layered Pyramid Approach](https://www.braintreecap.com/#): On the home page, the four investment layers, low-correlation construction, quarterly rebalancing description, and barbell preservation and growth structure.
+
+### Who BrainTree Capital Serves
+
+- [NRIs, RSU Holders, Business Owners, and Indian Investors](https://www.braintreecap.com/#): The home page audience section distinguishes NRIs, CXOs holding RSUs, business owners, and investors in India.
+- [All Weather Portfolio Audiences](https://www.braintreecap.com/portfolios/all-weather): The subpage identifies investors seeking less guesswork, families planning for global education, RSU holders, and business owners.
+
+### How It Works
+
+- [Account Opening and KYC Process](https://www.braintreecap.com/#how-it-works): Steps for opening an account, digital KYC, investor routing, RBI LRS for resident Indians, and minimum investment or top-up information.
+- [Open a Paasa Account](https://paasa.com/install-app?utm_source=BrainTreeCapital&utm_medium=Distribution&utm_campaign=referral-by-braintree-capital&utm_content=BRAINWM&utm_term=braintreecapital): External account-opening and dashboard platform linked from the website.
+
+### Frequently Asked Questions
+
+- [Frequently Asked Questions](https://www.braintreecap.com/#): The home page FAQ section covers compliance, platform safety, fees, and minimum investment amounts.
+
+### Compliance and Safety
+
+- [Portfolio Safety and Control](https://www.braintreecap.com/#): The home page describes securities held in the investor's name, compliance, digital KYC, and no-lock-in/no-exit-fee terms.
+- [Frequently Asked Questions](https://www.braintreecap.com/#): The approved FAQ provides regulatory, security, SIPC, custody, and withdrawal information.
+
+### Fees and Investment Minimums
+
+- [Portfolio and Fee Information](https://www.braintreecap.com/#): The FAQ states the 2% annual AUM fee and the minimum investment amounts for each named strategy.
+- [How to Start](https://www.braintreecap.com/#how-it-works): The process section states the US $10,000 minimum, US $1,000 top-up, and withdrawal terms.
+
+### Contact Information
+
+- [BrainTree Capital Contact Page](https://www.braintreecap.com/contact): Direct email contact and an option to schedule a 30-minute Zoom call.
+- [Direct Email](mailto:anurag@braintreecap.com): Email the BrainTree Capital team directly.
+- [Schedule a 30-Minute Consultation](https://calendly.com/braintree-capital/30min): External Calendly link for a 30-minute Zoom conversation.
+
+## Sitemap and Crawler Access
+
+- [XML Sitemap](https://www.braintreecap.com/sitemap.xml): Lists the home page, All Weather portfolio page, and contact page.
+- [robots.txt](https://www.braintreecap.com/robots.txt): The current file allows all crawlers and refers to the sitemap.
+
+## Information Requiring Founder or Compliance Review
+
+The current public website does not provide enough approved detail for the following topics:
+
+- A complete step-by-step funding and withdrawal procedure, transfer timelines, or supported funding currencies.
+- A detailed comparison of Wealth Builder and Income Builder asset allocation, portfolio construction, risk profile, or payout parameters.
+- A definitive statement that the All Weather Portfolio subpage is or is not the same product as BrainTree Wealth Builder. It appears closely related, but the current public copy uses both names without a clearly stated equivalence.
+- Specific tax-reporting forms or instructions for Indian residents, NRIs, GCC residents, or foreign investors.
+- Detailed third-party charges beyond the stated 2% annual AUM fee.
+- Exact descriptions of the legal Privacy, Terms, and Disclosures links in the footer. Those links currently point to fragment identifiers on the page and do not lead to published legal documents.
+
+No unsupported claims, guaranteed returns, performance forecasts, or individualized tax conclusions should be added to the llms.txt file until the relevant copy is confirmed.

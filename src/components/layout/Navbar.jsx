@@ -2,17 +2,16 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import BrandLogo from '../common/BrandLogo';
-import { APP_INSTALL_URL } from '../../constants/siteLinks';
+import { CALENDLY_URL } from '../../constants/siteLinks';
 
 const navItems = [
   { label: 'Portfolios', href: '#global-portfolios' },
   { label: 'Why Us', href: '#why-us' },
   { label: 'How it works', href: '#how-it-works' },
   { label: 'About', href: '#about' },
+  { label: 'Blogs', href: '/blog' },
   { label: 'Contact Us', href: '/contact' },
 ];
-
-const AUTH_URL = APP_INSTALL_URL;
 
 export default function Navbar() {
   const { pathname, hash } = useLocation();
@@ -47,6 +46,7 @@ export default function Navbar() {
   const isActive = (item) => {
     if (item.label === 'Portfolios') return pathname === '/' && hash === '#global-portfolios';
     if (item.label === 'Why Us') return pathname === '/' && hash === '#why-us';
+    if (item.label === 'Blogs') return pathname === '/blog' || pathname.startsWith('/blog/');
     if (item.label === 'Contact Us') return pathname === '/contact';
     return false;
   };
@@ -59,12 +59,11 @@ export default function Navbar() {
           {navItems.map((item) => {
             const active = isActive(item);
             const href = linkFor(item);
-            return <Link key={item.label} to={href} className={linkClass(active)}>{item.label}</Link>;
+            return <Link key={item.label} to={href} aria-current={active ? 'page' : undefined} className={linkClass(active)}>{item.label}</Link>;
           })}
         </div>
         <div className="flex shrink-0 items-center gap-2 sm:gap-3 xl:gap-2">
-          <a href={AUTH_URL} target="_blank" rel="noopener noreferrer" className="hidden h-10 items-center justify-center rounded-xl border border-[#D6E1F0] px-3 text-[13px] font-semibold text-navy transition-colors hover:border-[#AFC2E3] hover:bg-[#F7F9FD] xl:inline-flex 2xl:px-4 2xl:text-[14px]">Log in</a>
-          <a href={AUTH_URL} target="_blank" rel="noopener noreferrer" className="hidden h-10 items-center justify-center rounded-xl bg-blue px-3 text-[13px] font-semibold text-white shadow-[0_3px_8px_rgba(33,80,232,0.18)] transition-colors hover:bg-[#1B44C8] xl:inline-flex 2xl:px-4 2xl:text-[14px]">Sign up</a>
+          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="hidden h-10 items-center justify-center whitespace-nowrap rounded-xl bg-blue px-4 text-[13px] font-semibold text-white shadow-[0_3px_8px_rgba(33,80,232,0.18)] transition-colors hover:bg-[#1B44C8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue xl:inline-flex 2xl:text-[14px]">Speak with us</a>
           <button
             type="button"
             aria-label={menuOpen ? 'Close menu' : 'Open menu'}
@@ -82,12 +81,9 @@ export default function Navbar() {
             {navItems.map((item) => {
               const active = isActive(item);
               const href = linkFor(item);
-              return <Link key={item.label} to={href} onClick={() => setMenuOpen(false)} className={`${linkClass(active)} border-b border-[#EEF2F8] py-3`}>{item.label}</Link>;
+              return <Link key={item.label} to={href} aria-current={active ? 'page' : undefined} onClick={() => setMenuOpen(false)} className={`${linkClass(active)} border-b border-[#EEF2F8] py-3`}>{item.label}</Link>;
             })}
-            <div className="mt-5 grid grid-cols-2 gap-3">
-              <a href={AUTH_URL} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)} className="inline-flex h-11 items-center justify-center rounded-xl border border-[#D6E1F0] px-4 text-[14px] font-semibold text-navy transition-colors hover:border-[#AFC2E3] hover:bg-[#F7F9FD]">Log in</a>
-              <a href={AUTH_URL} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)} className="primary-button inline-flex h-11 items-center justify-center rounded-xl bg-blue px-4 text-[14px] font-semibold text-white shadow-[0_3px_8px_rgba(33,80,232,0.18)] hover:bg-[#1B44C8]">Sign up</a>
-            </div>
+            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)} className="primary-button mt-5 inline-flex h-11 w-full items-center justify-center rounded-xl bg-blue px-4 text-[14px] font-semibold text-white shadow-[0_3px_8px_rgba(33,80,232,0.18)] hover:bg-[#1B44C8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue">Speak with us</a>
           </div>
         </div>
       )}

@@ -3,20 +3,20 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    question: "What are the specific benefits of investing in BrainTree Capital's global portfolios?",
+    question: 'What are the specific benefits of investing in BrainTree Capital\u2019s global portfolios?',
     answer: {
       blocks: [
-        { type: 'paragraph', text: 'By choosing to invest in either or both of our portfolios, you gain 7 distinct benefits:' },
+        { type: 'paragraph', text: 'By investing in one or both of our global portfolios, you can enjoy these 7 benefits:' },
         {
           type: 'numbered',
           items: [
-            { title: 'Full Control:', text: 'At all times, you retain direct control over your money and securities.' },
-            { title: 'Zero Lock-in:', text: 'Withdraw anytime with full liquidity - no exit fee and no lock-in period.' },
-            { title: 'Easy to Operate:', text: 'Invest and withdraw with a single click through the Paasa dashboard.' },
-            { title: 'Currency Advantage:', text: 'Make the US Dollar work for you as a structural hedge.' },
-            { title: 'No-Hassle Rebalancing:', text: 'Portfolio rebalancing is generally carried out by our team every quarter. You will receive an email notification to review and approve the proposed changes.' },
-            { title: 'Fully Compliant:', text: 'Our investment process follows the applicable regulations in India (RBI/LRS) and the USA (SEC/FINRA).' },
-            { title: 'Insured:', text: 'Eligible money and securities are protected under SIPC coverage, subject to its terms and conditions, up to US $500,000.' },
+            { title: 'Full Control:', text: 'View your investments and track your portfolio\u2019s performance through the investment platform.' },
+            { title: 'No Lock-in:', text: 'No lock-in period or exit fee. You can withdraw your money, subject to account terms and withdrawal processing time.' },
+            { title: 'Easy to Use:', text: 'Invest, check and manage your portfolio through a simple digital platform.' },
+            { title: 'Global Diversification:', text: 'Invest in global markets, including the US Dollar. This can help spread your investments across different markets and currencies.' },
+            { title: 'No-Hassle Rebalancing:', text: 'Portfolio rebalancing is generally carried out by our team every quarter.' },
+            { title: 'Regulatory Compliance:', text: 'Our investment process follows the applicable rules for investing in India and the United States.' },
+            { title: 'Brokerage Account Protection:', text: 'Eligible investments held with a SIPC-member brokerage may be protected under SIPC rules, subject to their terms and limits. SIPC does not protect against losses due to market changes.' },
           ],
         },
       ],
@@ -26,34 +26,35 @@ const faqs = [
     question: 'Are these portfolios regulated and compliant with Indian and US laws?',
     answer: {
       blocks: [
-        { type: 'paragraph', text: 'Yes. Our investment offering is designed to comply with applicable regulations in both India and the USA.' },
+        { type: 'paragraph', text: 'Yes. Our investment process is designed to follow the applicable rules and regulations in India and the United States.' },
         {
           type: 'numbered',
           items: [
-            { title: 'India - RBI Liberalised Remittance Scheme (LRS):', text: "The RBI's Liberalised Remittance Scheme allows resident Indian individuals to remit funds abroad for permitted investments. The current annual limit is up to US $250,000 per person, subject to applicable RBI rules." },
-            { title: 'USA - SEC & FINRA Registered:', text: 'The portfolio holdings are listed on the New York Stock Exchange or other recognised stock exchanges. Our broker and custodian is Interactive Brokers (IBKR), which is registered with the Securities and Exchange Commission (SEC) and subject to applicable FINRA regulations.' },
+            { title: 'India — RBI Liberalised Remittance Scheme (LRS):', text: 'The RBI\u2019s LRS allows resident Indians to send money abroad for permitted investments. The annual limit is up to US $250,000 per person, subject to RBI rules.' },
+            { title: 'USA — Brokerage and Custody:', text: 'Your investments in Global stocks and ETFs are held through U.S. SIPC-member broker-dealer. These arrangements follow the relevant US rules and regulations.' },
           ],
         },
+        { type: 'paragraph', text: 'Eligible securities and cash held with a qualifying SIPC-member brokerage may be protected under SIPC, Upto $500k SIPC does not cover losses caused by market movements.' },
+        { type: 'paragraph', text: 'Your investments are held through the brokerage and custody arrangements applicable to your account.' },
       ],
-      highlight: 'Your money account (wallet) is held with Citi Bank.',
     },
   },
   {
-    question: 'How safe is the platform?',
+    question: 'How safe is the investment platform?',
     answer: {
       blocks: [
-        { type: 'paragraph', text: 'Paasa uses security measures designed to protect your personal and financial information.' },
+        { type: 'paragraph', text: 'The platform uses security measures designed to help protect your personal and financial information.' },
         {
           type: 'numbered',
           items: [
-            { title: 'Encryption:', text: 'Client data is protected using 256-bit encryption.' },
-            { title: 'Security testing:', text: 'Paasa conducts regular Vulnerability Assessment and Penetration Testing (VAPT) to identify and address potential security vulnerabilities.' },
-            { title: 'ISO 27001:', text: 'Paasa has completed the required checks for ISO 27001 certification.' },
-            { title: 'Separation of funds:', text: "Client funds are held separately from Paasa's operational funds." },
-            { title: 'Withdrawal controls:', text: "Withdrawals can only be made to a bank account held in the client's own name." },
+            { title: 'Data Encryption:', text: 'Client data is protected using 256-bit encryption.' },
+            { title: 'Account Security:', text: 'Security measures are designed to help protect your account and reduce the risk of unauthorised access.' },
+            { title: 'Investment Protection:', text: 'Your investments are subject to the applicable brokerage, custody and account protection arrangements.' },
+            { title: 'Security Practices:', text: 'Measures are in place to help reduce security and fraud risks.' },
           ],
         },
-        { type: 'paragraph', text: 'These measures are designed to reduce security and fraud risks. However, no system can guarantee complete protection against every security threat.' },
+        { type: 'paragraph', text: 'These measures are designed to help protect your information and investments. However, no system can guarantee complete protection against every security threat.' },
+        { type: 'paragraph', text: 'Investments are subject to market risks, and the value of your investments may rise or fall.' },
       ],
     },
   },

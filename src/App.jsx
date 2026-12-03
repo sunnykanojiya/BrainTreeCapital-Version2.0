@@ -1,15 +1,18 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import {
   FileText,
   PenLine,
   PlayCircle,
-  Search,
 } from 'lucide-react';
 import SiteLayout from './components/layout/SiteLayout';
 import AllWeatherPage from './pages/AllWeather';
 import ContactPage from './pages/Contact';
 import Home from './pages/Home';
+import { updatePageMetadata } from './lib/pageMetadata';
+
+const BlogPage = lazy(() => import('./pages/Blog'));
+const BlogArticlePage = lazy(() => import('./pages/BlogArticle'));
 
 const pageMetadata = {
   '/': {
@@ -23,6 +26,14 @@ const pageMetadata = {
   '/portfolios/all-weather': {
     title: 'All Weather Portfolio | BrainTree Capital',
     description: "Learn about BrainTree Capital's All Weather portfolio.",
+  },
+  '/blog': {
+    title: 'Blogs | BrainTree Capital',
+    description: 'Insights and perspectives on global investing from BrainTree Capital.',
+  },
+  '/blog/:slug': {
+    title: 'Blog Article | BrainTree Capital',
+    description: 'Read insights and perspectives on global investing from BrainTree Capital.',
   },
 };
 
@@ -39,27 +50,26 @@ function RouteMetadata() {
 
   useEffect(() => {
     const normalizedPath = pathname.replace(/\/+$/, '') || '/';
-    const page = pageMetadata[normalizedPath] ?? pageMetadata['/'];
-    const canonicalUrl = `https://www.braintreecap.com${normalizedPath === '/' ? '/' : normalizedPath}`;
-    const values = [
-      ['meta[name="description"]', 'content', page.description],
-      ['link[rel="canonical"]', 'href', canonicalUrl],
-      ['meta[property="og:title"]', 'content', page.title],
-      ['meta[property="og:description"]', 'content', page.description],
-      ['meta[property="og:url"]', 'content', canonicalUrl],
-      ['meta[name="twitter:title"]', 'content', page.title],
-      ['meta[name="twitter:description"]', 'content', page.description],
-    ];
-
-    document.title = page.title;
-    values.forEach(([selector, attribute, value]) => {
-      document.querySelector(selector)?.setAttribute(attribute, value);
+    const page = normalizedPath.startsWith('/blog/')
+      ? pageMetadata['/blog/:slug']
+      : pageMetadata[normalizedPath] ?? pageMetadata['/'];
+    updatePageMetadata({
+      ...page,
+      path: normalizedPath,
+      type: normalizedPath.startsWith('/blog/') ? 'article' : 'website',
     });
   }, [pathname]);
 
   return null;
 }
 
+function BlogLoadingState() {
+  return (
+    <main role="status" className="min-h-[65vh] bg-[#F7FAFD] px-4 py-16 text-center text-[14px] text-[#475775]">
+      Loading BrainTree Insights…
+    </main>
+  );
+}
 
 
 // return (
@@ -114,6 +124,22 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/portfolios/all-weather" element={<AllWeatherPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route
+            path="/blog"
+            element={
+              <Suspense fallback={<BlogLoadingState />}>
+                <BlogPage />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/blog/:slug"
+            element={
+              <Suspense fallback={<BlogLoadingState />}>
+                <BlogArticlePage />
+              </Suspense>
+            }
+          />
         </Route>
       </Routes>
     </BrowserRouter>

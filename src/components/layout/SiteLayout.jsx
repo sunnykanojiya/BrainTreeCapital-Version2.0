@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
-import AnnouncementBar from './AnnouncementBar';
 import Navbar from './Navbar';
 
 export default function SiteLayout() {
@@ -55,7 +54,6 @@ export default function SiteLayout() {
 
   return (
     <div className="text-navy">
-      {pathname === '/' && <AnnouncementBar />}
       <Navbar key={pathname} />
       <Outlet />
     </div>
