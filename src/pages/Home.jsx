@@ -38,7 +38,7 @@ export default function Home() {
 
         <FAQSection />
 
-        <FinalCTA bookingOnly />
+        <FinalCTA />
       </main>
       <SiteFooter />
     </>
